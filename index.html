@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subdomain Takeover PoC</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0d1117;
+            color: #c9d1d9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 600px;
+            padding: 40px;
+            text-align: center;
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            background: #161b22;
+        }
+
+        h1 {
+            color: #58a6ff;
+        }
+
+        .status {
+            color: #3fb950;
+            font-weight: bold;
+        }
+
+        code {
+            color: #79c0ff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Subdomain Takeover PoC</h1>
+
+        <p class="status">GitHub Pages Deployment Successful</p>
+
+        <p>
+            This page demonstrates successful control
+            over the affected subdomain.
+        </p>
+
+        <p><strong>Security Research PoC</strong></p>
+
+        <p>
+            A potentially dangling DNS record was identified
+            and successfully verified.
+        </p>
+
+        <p>Researcher: YOUR_NAME</p>
+
+        <p>Target: <code>sub.example.com</code></p>
+
+        <p>
+            <small>
+                No user data was accessed or modified.
+            </small>
+        </p>
+    </div>
+</body>
+</html>
